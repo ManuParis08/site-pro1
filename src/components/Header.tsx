@@ -35,14 +35,6 @@ export function Header() {
               {link.label}
             </a>
           ))}
-          <a
-            href={siteInfo.whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            Prendre RDV
-          </a>
         </nav>
 
         <button
@@ -75,17 +67,6 @@ export function Header() {
                 </a>
               </li>
             ))}
-            <li className="pt-2">
-              <a
-                href={siteInfo.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setMenuOpen(false)}
-                className="inline-flex w-full items-center justify-center rounded-full bg-accent px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-accent-hover"
-              >
-                Prendre RDV sur WhatsApp
-              </a>
-            </li>
           </ul>
         </nav>
       )}
