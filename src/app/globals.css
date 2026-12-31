@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/*
+ * Tokens de design éditables visuellement (Tailwind CSS v4).
+ * Palette inspirée de l'univers chaud et minéral du site initial (#CCAE93).
+ */
+@theme {
+  --color-surface: #faf7f2;
+  --color-surface-alt: #f2ebe2;
+  --color-surface-card: #ffffff;
+  --color-ink: #241d18;
+  --color-ink-muted: #5c5047;
+  --color-sand: #ccae93;
+  --color-sand-soft: #e6d7c8;
+  --color-accent: #7a583b;
+  --color-accent-hover: #62452d;
+  --color-line: #e2d7ca;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+  }
+}

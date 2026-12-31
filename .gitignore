@@ -1,0 +1,23 @@
+# Dépendances
+/node_modules
+/.pnp
+.pnp.js
+
+# Build Next.js et export statique
+/.next/
+/out/
+/build
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Variables d'environnement locales
+.env*.local
+
+# Journaux et système
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
